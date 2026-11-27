@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ANSHU CAFÉ | Coffee &amp; More</title>
+<!-- Bootstrap CSS -->
+<!-- Bootstrap Icons -->
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Custom CSS -->
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav aria-label="Main navigation" class="navbar navbar-expand-lg cafe-navbar">
+<div class="container">
+<a class="navbar-brand cafe-logo" href="#home">
+            ANSHU CAFÉ
+        </a>
+<button aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" type="button">☰</button>
+<div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+<ul class="navbar-nav gap-lg-3">
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="#menu">Menu</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#about">About Us</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#gallery">Gallery</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+</ul>
+</div>
+<a class="btn order-btn" href="#menu">
+            Order Now
+        </a>
+</div>
+</nav>
+<!-- HERO SECTION -->
+<section class="hero-section" id="home">
+<div class="hero-content">
+<h1>Our Menu.</h1>
+<p>Crafted with care. Served with love.</p>
+</div>
+</section>
+<!-- MENU SECTION -->
+<section class="menu-section" id="menu">
+<div class="container">
+<!-- MENU HEADER -->
+<div class="menu-header d-flex justify-content-between align-items-center">
+<div>
+<h2>Menu</h2>
+<p>drinks &amp; more</p>
+</div>
+<button aria-controls="basketDialog" aria-haspopup="dialog" class="btn basket-btn" type="button">
+                My Basket
+                <span id="cartCount">0</span>
+</button>
+</div>
+<!-- CATEGORY FILTER -->
+<div class="category-filter">
+<button aria-pressed="true" class="category-btn active" data-category="all" type="button">
+                All
+            </button>
+<button aria-pressed="false" class="category-btn" data-category="hot" type="button">
+                Hot Coffee
+            </button>
+<button aria-pressed="false" class="category-btn" data-category="cold" type="button">
+                Cold Coffee
+            </button>
+<button aria-pressed="false" class="category-btn" data-category="tea" type="button">
+                Tea &amp; Refreshers
+            </button>
+<button aria-pressed="false" class="category-btn" data-category="breakfast" type="button">
+                Breakfast
+            </button>
+<button aria-pressed="false" class="category-btn" data-category="dessert" type="button">
+                Desserts
+            </button>
+</div>
+<!-- PRODUCT GRID -->
+<div class="row g-4" id="gallery">
+<!-- PRODUCT 1 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="hot">
+<div class="product-card">
+<img alt="Classic Cappuccino" decoding="async" loading="lazy" src="https://i.pinimg.com/1200x/d3/32/fd/d332fd633190b268c74c5ffe21ab98bb.jpg"/>
+<h6>Classic Cappuccino</h6>
+<p>Espresso steamed milk &amp; thick foam.</p>
+<div class="product-bottom">
+<strong>$4.50</strong>
+<button aria-label="Add Classic Cappuccino to basket" class="add-btn" data-name="Classic Cappuccino" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 2 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="hot">
+<div class="product-card">
+<img alt="Cafe Latte" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/8e/41/dd/8e41dd49821ad3f6cd98b330b954944a.jpg"/>
+<h6>Café Latte</h6>
+<p>Espresso with steamed milk &amp; light foam.</p>
+<div class="product-bottom">
+<strong>$4.80</strong>
+<button aria-label="Add Cafe Latte to basket" class="add-btn" data-name="Cafe Latte" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 3 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="hot">
+<div class="product-card">
+<img alt="Americano" decoding="async" loading="lazy" src="https://i.pinimg.com/1200x/cb/48/db/cb48db04009801523739569e0f33cfc3.jpg"/>
+<h6>Americano</h6>
+<p>Rich espresso shots with hot water.</p>
+<div class="product-bottom">
+<strong>$3.90</strong>
+<button aria-label="Add Americano to basket" class="add-btn" data-name="Americano" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 4 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="hot">
+<div class="product-card">
+<img alt="Mocha" decoding="async" loading="lazy" src="https://i.pinimg.com/1200x/67/bf/bc/67bfbc8cbc8bc11bf4a70d529eb08758.jpg"/>
+<h6>Mocha</h6>
+<p>Espresso with dark chocolate &amp; milk.</p>
+<div class="product-bottom">
+<strong>$5.20</strong>
+<button aria-label="Add Mocha to basket" class="add-btn" data-name="Mocha" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 5 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="cold">
+<div class="product-card">
+<img alt="Iced Latte" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/8f/8a/56/8f8a564d29d298bfdf3b79e154473736.jpg"/>
+<h6>Iced Latte</h6>
+<p>Chilled espresso with milk over ice.</p>
+<div class="product-bottom">
+<strong>$5.50</strong>
+<button aria-label="Add Iced Latte to basket" class="add-btn" data-name="Iced Latte" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 6 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="cold">
+<div class="product-card">
+<img alt="Cold Coffee" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/fb/bf/5b/fbbf5b14feb98077a87ad935ddb654ef.jpg"/>
+<h6>Cold Coffee</h6>
+<p>Classic blended iced coffee.</p>
+<div class="product-bottom">
+<strong>$4.90</strong>
+<button aria-label="Add Cold Coffee to basket" class="add-btn" data-name="Cold Coffee" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 7 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="tea">
+<div class="product-card">
+<img alt="Masala Chai" decoding="async" loading="lazy" src="https://i.pinimg.com/1200x/10/17/55/10175591ec42e361726e96a4b944bb9d.jpg"/>
+<h6>Masala Chai</h6>
+<p>Spiced Indian black tea with milk.</p>
+<div class="product-bottom">
+<strong>$3.50</strong>
+<button aria-label="Add Masala Chai to basket" class="add-btn" data-name="Masala Chai" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 8 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="breakfast">
+<div class="product-card">
+<img alt="Grilled Sandwich" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/0d/5e/57/0d5e5795c6982fe728c7665d399bf465.jpg"/>
+<h6>Grilled Sandwich</h6>
+<p>Toasted with cheese and vegetables.</p>
+<div class="product-bottom">
+<strong>$5.00</strong>
+<button aria-label="Add Grilled Sandwich to basket" class="add-btn" data-name="Grilled Sandwich" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 9 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="breakfast">
+<div class="product-card">
+<img alt="Butter Croissant" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/ea/19/9b/ea199bb503fdeb5c9d3546d9656ba96c.jpg"/>
+<h6>Butter Croissant</h6>
+<p>Flaky, golden baked pastry.</p>
+<div class="product-bottom">
+<strong>$3.80</strong>
+<button aria-label="Add Butter Croissant to basket" class="add-btn" data-name="Butter Croissant" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 10 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="breakfast">
+<div class="product-card">
+<img alt="Fresh Croissant" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/7a/0e/d3/7a0ed3f46b8c708c1c7cda862f1a47f0.jpg"/>
+<h6>Fresh Pastry</h6>
+<p>Freshly baked buttery pastry.</p>
+<div class="product-bottom">
+<strong>$4.20</strong>
+<button aria-label="Add Fresh Pastry to basket" class="add-btn" data-name="Fresh Pastry" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 11 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="dessert">
+<div class="product-card">
+<img alt="Chocolate Brownie" decoding="async" loading="lazy" src="https://i.pinimg.com/1200x/54/7b/7a/547b7aa09e2470eff41cb53030fc2208.jpg"/>
+<h6>Chocolate Brownie</h6>
+<p>Brownie-rich, fudgy and decadent.</p>
+<div class="product-bottom">
+<strong>$4.50</strong>
+<button aria-label="Add Chocolate Brownie to basket" class="add-btn" data-name="Chocolate Brownie" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- PRODUCT 12 -->
+<div class="col-6 col-md-4 col-lg-2 product-item" data-category="dessert">
+<div class="product-card">
+<img alt="Cheesecake" decoding="async" loading="lazy" src="https://i.pinimg.com/736x/77/fc/ef/77fceff38c5b6f3d271ddca20efbe277.jpg"/>
+<h6>Cheesecake</h6>
+<p>Creamy with a graham crust.</p>
+<div class="product-bottom">
+<strong>$5.20</strong>
+<button aria-label="Add Cheesecake to basket" class="add-btn" data-name="Cheesecake" type="button">+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SIGNATURE COFFEE -->
+<section class="signature-section" id="about">
+<div class="container">
+<div class="row g-0 signature-card">
+<div class="col-md-6">
+<img alt="ANSHU signature coffee" class="signature-image" data-fallback="images/signature-coffee.svg" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&amp;auto=format&amp;fit=crop&amp;q=85"/>
+</div>
+<div class="col-md-6 signature-content">
+<p>ANSHU CAFÉ</p>
+<h2>Signature Coffee</h2>
+<p class="signature-description">
+                    Our house-special blend, carefully crafted
+                    with rich espresso, secret infused flavors,
+                    and a velvety smooth finish.
+                </p>
+<h3>$5.50</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="footer-section" id="contact">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-3">
+<h3>ANSHU CAFÉ</h3>
+</div>
+<div class="col-md-5 footer-links">
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About Us</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+<div class="col-md-4 footer-info">
+<p>Opening Hours: 9 AM – 10 PM</p>
+<p>Contact: +91 98765 43210</p>
+<p>Instagram | Facebook</p>
+<p>Kerala, India</p>
+</div>
+</div>
+<hr/>
+<p class="copyright">
+            © 2026 ANSHU CAFÉ. All Rights Reserved.
+        </p>
+</div>
+</footer>
+<!-- BOOTSTRAP JAVASCRIPT -->
+<!-- CUSTOM JAVASCRIPT -->
+<dialog aria-labelledby="basketTitle" class="basket-dialog" id="basketDialog"><div class="basket-heading"><h2 id="basketTitle">My Basket</h2><button aria-label="Close basket" class="close-basket" type="button">×</button></div><div id="basketItems"></div><div class="basket-total"><strong>Total</strong><strong id="basketTotal">$0.00</strong></div><button class="clear-basket" type="button">Clear basket</button><p class="basket-note">Demo basket only — no online payment or order submission.</p></dialog><div aria-live="polite" class="sr-only" id="cartStatus" role="status"></div><script defer="" src="script.js"></script>
+</body>
+</html>
